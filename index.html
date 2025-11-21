@@ -702,9 +702,6 @@
 
         function updateColorPreview(colorId) {
             const colorInput = document.getElementById(colorId);
-            const previewId = 'preview' + colorId.slice(-1);
-            const preview = document.getElementById(previewId);
-            preview.textContent = colorInput.value.toUpperCase();
             
             // Update sidebar
             const colorNum = colorId.slice(-1);
